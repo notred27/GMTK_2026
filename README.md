@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Revolution</h1>
+<img src="README/cover.png" alt="Revolution" width="480" />
 
 <b>You are responsible for all the light in the world. Recover it before your energy runs out.</b>
 
